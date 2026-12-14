@@ -104,6 +104,7 @@ My solved LeetCode Questions - Created using [LeetHub 2.0](https://github.com/ma
 | [0189-rotate-array](https://github.com/cinematicbug/LeetCode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/cinematicbug/LeetCode/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/cinematicbug/LeetCode/tree/master/0283-move-zeroes) |
+| [0295-find-median-from-data-stream](https://github.com/cinematicbug/LeetCode/tree/master/0295-find-median-from-data-stream) |
 | [0344-reverse-string](https://github.com/cinematicbug/LeetCode/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/cinematicbug/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/cinematicbug/LeetCode/tree/master/0455-assign-cookies) |
@@ -167,6 +168,7 @@ My solved LeetCode Questions - Created using [LeetHub 2.0](https://github.com/ma
 | [0088-merge-sorted-array](https://github.com/cinematicbug/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/cinematicbug/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/cinematicbug/LeetCode/tree/master/0217-contains-duplicate) |
+| [0295-find-median-from-data-stream](https://github.com/cinematicbug/LeetCode/tree/master/0295-find-median-from-data-stream) |
 | [0349-intersection-of-two-arrays](https://github.com/cinematicbug/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/cinematicbug/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0455-assign-cookies](https://github.com/cinematicbug/LeetCode/tree/master/0455-assign-cookies) |
@@ -395,6 +397,7 @@ My solved LeetCode Questions - Created using [LeetHub 2.0](https://github.com/ma
 | [0155-min-stack](https://github.com/cinematicbug/LeetCode/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/cinematicbug/LeetCode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/cinematicbug/LeetCode/tree/master/0232-implement-queue-using-stacks) |
+| [0295-find-median-from-data-stream](https://github.com/cinematicbug/LeetCode/tree/master/0295-find-median-from-data-stream) |
 | [0303-range-sum-query-immutable](https://github.com/cinematicbug/LeetCode/tree/master/0303-range-sum-query-immutable) |
 ## Prefix Sum
 |  |
@@ -476,6 +479,7 @@ My solved LeetCode Questions - Created using [LeetHub 2.0](https://github.com/ma
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/cinematicbug/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
+| [0295-find-median-from-data-stream](https://github.com/cinematicbug/LeetCode/tree/master/0295-find-median-from-data-stream) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/cinematicbug/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0744-network-delay-time](https://github.com/cinematicbug/LeetCode/tree/master/0744-network-delay-time) |
 | [0803-cheapest-flights-within-k-stops](https://github.com/cinematicbug/LeetCode/tree/master/0803-cheapest-flights-within-k-stops) |
@@ -530,4 +534,8 @@ My solved LeetCode Questions - Created using [LeetHub 2.0](https://github.com/ma
 |  |
 | ------- |
 | [1014-k-closest-points-to-origin](https://github.com/cinematicbug/LeetCode/tree/master/1014-k-closest-points-to-origin) |
+## Data Stream
+|  |
+| ------- |
+| [0295-find-median-from-data-stream](https://github.com/cinematicbug/LeetCode/tree/master/0295-find-median-from-data-stream) |
 <!---LeetCode Topics End-->
