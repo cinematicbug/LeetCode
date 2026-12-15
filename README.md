@@ -59,6 +59,7 @@ My solved LeetCode Questions - Created using [LeetHub 2.0](https://github.com/ma
 | [0283-move-zeroes](https://github.com/cinematicbug/LeetCode/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/cinematicbug/LeetCode/tree/master/0303-range-sum-query-immutable) |
 | [0322-coin-change](https://github.com/cinematicbug/LeetCode/tree/master/0322-coin-change) |
+| [0347-top-k-frequent-elements](https://github.com/cinematicbug/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/cinematicbug/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/cinematicbug/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0455-assign-cookies](https://github.com/cinematicbug/LeetCode/tree/master/0455-assign-cookies) |
@@ -169,6 +170,7 @@ My solved LeetCode Questions - Created using [LeetHub 2.0](https://github.com/ma
 | [0215-kth-largest-element-in-an-array](https://github.com/cinematicbug/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/cinematicbug/LeetCode/tree/master/0217-contains-duplicate) |
 | [0295-find-median-from-data-stream](https://github.com/cinematicbug/LeetCode/tree/master/0295-find-median-from-data-stream) |
+| [0347-top-k-frequent-elements](https://github.com/cinematicbug/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/cinematicbug/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/cinematicbug/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0455-assign-cookies](https://github.com/cinematicbug/LeetCode/tree/master/0455-assign-cookies) |
@@ -198,6 +200,7 @@ My solved LeetCode Questions - Created using [LeetHub 2.0](https://github.com/ma
 | [0160-intersection-of-two-linked-lists](https://github.com/cinematicbug/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0202-happy-number](https://github.com/cinematicbug/LeetCode/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/cinematicbug/LeetCode/tree/master/0217-contains-duplicate) |
+| [0347-top-k-frequent-elements](https://github.com/cinematicbug/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/cinematicbug/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0387-first-unique-character-in-a-string](https://github.com/cinematicbug/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/cinematicbug/LeetCode/tree/master/0496-next-greater-element-i) |
@@ -262,6 +265,7 @@ My solved LeetCode Questions - Created using [LeetHub 2.0](https://github.com/ma
 ## Counting
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/cinematicbug/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/cinematicbug/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [1786-count-the-number-of-consistent-strings](https://github.com/cinematicbug/LeetCode/tree/master/1786-count-the-number-of-consistent-strings) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/cinematicbug/LeetCode/tree/master/3872-find-most-frequent-vowel-and-consonant) |
@@ -430,6 +434,7 @@ My solved LeetCode Questions - Created using [LeetHub 2.0](https://github.com/ma
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/cinematicbug/LeetCode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/cinematicbug/LeetCode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0215-kth-largest-element-in-an-array](https://github.com/cinematicbug/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/cinematicbug/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [1014-k-closest-points-to-origin](https://github.com/cinematicbug/LeetCode/tree/master/1014-k-closest-points-to-origin) |
 | [1285-balance-a-binary-search-tree](https://github.com/cinematicbug/LeetCode/tree/master/1285-balance-a-binary-search-tree) |
 ## Queue
@@ -480,6 +485,7 @@ My solved LeetCode Questions - Created using [LeetHub 2.0](https://github.com/ma
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/cinematicbug/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0295-find-median-from-data-stream](https://github.com/cinematicbug/LeetCode/tree/master/0295-find-median-from-data-stream) |
+| [0347-top-k-frequent-elements](https://github.com/cinematicbug/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/cinematicbug/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0744-network-delay-time](https://github.com/cinematicbug/LeetCode/tree/master/0744-network-delay-time) |
 | [0803-cheapest-flights-within-k-stops](https://github.com/cinematicbug/LeetCode/tree/master/0803-cheapest-flights-within-k-stops) |
@@ -529,6 +535,7 @@ My solved LeetCode Questions - Created using [LeetHub 2.0](https://github.com/ma
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/cinematicbug/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/cinematicbug/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [1014-k-closest-points-to-origin](https://github.com/cinematicbug/LeetCode/tree/master/1014-k-closest-points-to-origin) |
 ## K-D Tree
 |  |
@@ -538,4 +545,8 @@ My solved LeetCode Questions - Created using [LeetHub 2.0](https://github.com/ma
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/cinematicbug/LeetCode/tree/master/0295-find-median-from-data-stream) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/cinematicbug/LeetCode/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
