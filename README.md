@@ -141,6 +141,7 @@ My solved LeetCode Questions - Created using [LeetHub 2.0](https://github.com/ma
 | [0292-nim-game](https://github.com/cinematicbug/LeetCode/tree/master/0292-nim-game) |
 | [1013-fibonacci-number](https://github.com/cinematicbug/LeetCode/tree/master/1013-fibonacci-number) |
 | [1014-k-closest-points-to-origin](https://github.com/cinematicbug/LeetCode/tree/master/1014-k-closest-points-to-origin) |
+| [1236-n-th-tribonacci-number](https://github.com/cinematicbug/LeetCode/tree/master/1236-n-th-tribonacci-number) |
 | [2106-find-greatest-common-divisor-of-array](https://github.com/cinematicbug/LeetCode/tree/master/2106-find-greatest-common-divisor-of-array) |
 | [2383-add-two-integers](https://github.com/cinematicbug/LeetCode/tree/master/2383-add-two-integers) |
 | [2571-find-the-pivot-integer](https://github.com/cinematicbug/LeetCode/tree/master/2571-find-the-pivot-integer) |
@@ -422,10 +423,12 @@ My solved LeetCode Questions - Created using [LeetHub 2.0](https://github.com/ma
 | [0322-coin-change](https://github.com/cinematicbug/LeetCode/tree/master/0322-coin-change) |
 | [0803-cheapest-flights-within-k-stops](https://github.com/cinematicbug/LeetCode/tree/master/0803-cheapest-flights-within-k-stops) |
 | [1013-fibonacci-number](https://github.com/cinematicbug/LeetCode/tree/master/1013-fibonacci-number) |
+| [1236-n-th-tribonacci-number](https://github.com/cinematicbug/LeetCode/tree/master/1236-n-th-tribonacci-number) |
 ## Memoization
 |  |
 | ------- |
 | [1013-fibonacci-number](https://github.com/cinematicbug/LeetCode/tree/master/1013-fibonacci-number) |
+| [1236-n-th-tribonacci-number](https://github.com/cinematicbug/LeetCode/tree/master/1236-n-th-tribonacci-number) |
 ## Divide and Conquer
 |  |
 | ------- |
