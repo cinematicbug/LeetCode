@@ -135,6 +135,7 @@ My solved LeetCode Questions - Created using [LeetHub 2.0](https://github.com/ma
 | ------- |
 | [0002-add-two-numbers](https://github.com/cinematicbug/LeetCode/tree/master/0002-add-two-numbers) |
 | [0067-add-binary](https://github.com/cinematicbug/LeetCode/tree/master/0067-add-binary) |
+| [0070-climbing-stairs](https://github.com/cinematicbug/LeetCode/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/cinematicbug/LeetCode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/cinematicbug/LeetCode/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/cinematicbug/LeetCode/tree/master/0231-power-of-two) |
@@ -420,6 +421,7 @@ My solved LeetCode Questions - Created using [LeetHub 2.0](https://github.com/ma
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/cinematicbug/LeetCode/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/cinematicbug/LeetCode/tree/master/0070-climbing-stairs) |
 | [0152-maximum-product-subarray](https://github.com/cinematicbug/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0322-coin-change](https://github.com/cinematicbug/LeetCode/tree/master/0322-coin-change) |
 | [0803-cheapest-flights-within-k-stops](https://github.com/cinematicbug/LeetCode/tree/master/0803-cheapest-flights-within-k-stops) |
@@ -428,6 +430,7 @@ My solved LeetCode Questions - Created using [LeetHub 2.0](https://github.com/ma
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/cinematicbug/LeetCode/tree/master/0070-climbing-stairs) |
 | [1013-fibonacci-number](https://github.com/cinematicbug/LeetCode/tree/master/1013-fibonacci-number) |
 | [1236-n-th-tribonacci-number](https://github.com/cinematicbug/LeetCode/tree/master/1236-n-th-tribonacci-number) |
 ## Divide and Conquer
