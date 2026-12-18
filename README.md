@@ -136,6 +136,7 @@ My solved LeetCode Questions - Created using [LeetHub 2.0](https://github.com/ma
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/cinematicbug/LeetCode/tree/master/0002-add-two-numbers) |
+| [0062-unique-paths](https://github.com/cinematicbug/LeetCode/tree/master/0062-unique-paths) |
 | [0067-add-binary](https://github.com/cinematicbug/LeetCode/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/cinematicbug/LeetCode/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/cinematicbug/LeetCode/tree/master/0189-rotate-array) |
@@ -423,6 +424,7 @@ My solved LeetCode Questions - Created using [LeetHub 2.0](https://github.com/ma
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/cinematicbug/LeetCode/tree/master/0053-maximum-subarray) |
+| [0062-unique-paths](https://github.com/cinematicbug/LeetCode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/cinematicbug/LeetCode/tree/master/0070-climbing-stairs) |
 | [0152-maximum-product-subarray](https://github.com/cinematicbug/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/cinematicbug/LeetCode/tree/master/0198-house-robber) |
@@ -570,4 +572,8 @@ My solved LeetCode Questions - Created using [LeetHub 2.0](https://github.com/ma
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/cinematicbug/LeetCode/tree/master/0023-merge-k-sorted-lists) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/cinematicbug/LeetCode/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
