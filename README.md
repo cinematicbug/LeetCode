@@ -69,6 +69,7 @@ My solved LeetCode Questions - Created using [LeetHub 2.0](https://github.com/ma
 | [0713-subarray-product-less-than-k](https://github.com/cinematicbug/LeetCode/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/cinematicbug/LeetCode/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/cinematicbug/LeetCode/tree/master/0739-daily-temperatures) |
+| [0747-min-cost-climbing-stairs](https://github.com/cinematicbug/LeetCode/tree/master/0747-min-cost-climbing-stairs) |
 | [0882-peak-index-in-a-mountain-array](https://github.com/cinematicbug/LeetCode/tree/master/0882-peak-index-in-a-mountain-array) |
 | [0898-transpose-matrix](https://github.com/cinematicbug/LeetCode/tree/master/0898-transpose-matrix) |
 | [0917-boats-to-save-people](https://github.com/cinematicbug/LeetCode/tree/master/0917-boats-to-save-people) |
@@ -424,6 +425,7 @@ My solved LeetCode Questions - Created using [LeetHub 2.0](https://github.com/ma
 | [0070-climbing-stairs](https://github.com/cinematicbug/LeetCode/tree/master/0070-climbing-stairs) |
 | [0152-maximum-product-subarray](https://github.com/cinematicbug/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0322-coin-change](https://github.com/cinematicbug/LeetCode/tree/master/0322-coin-change) |
+| [0747-min-cost-climbing-stairs](https://github.com/cinematicbug/LeetCode/tree/master/0747-min-cost-climbing-stairs) |
 | [0803-cheapest-flights-within-k-stops](https://github.com/cinematicbug/LeetCode/tree/master/0803-cheapest-flights-within-k-stops) |
 | [1013-fibonacci-number](https://github.com/cinematicbug/LeetCode/tree/master/1013-fibonacci-number) |
 | [1236-n-th-tribonacci-number](https://github.com/cinematicbug/LeetCode/tree/master/1236-n-th-tribonacci-number) |
