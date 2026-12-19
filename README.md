@@ -42,6 +42,7 @@ My solved LeetCode Questions - Created using [LeetHub 2.0](https://github.com/ma
 | [0053-maximum-subarray](https://github.com/cinematicbug/LeetCode/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/cinematicbug/LeetCode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/cinematicbug/LeetCode/tree/master/0057-insert-interval) |
+| [0063-unique-paths-ii](https://github.com/cinematicbug/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/cinematicbug/LeetCode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/cinematicbug/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/cinematicbug/LeetCode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -327,6 +328,7 @@ My solved LeetCode Questions - Created using [LeetHub 2.0](https://github.com/ma
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/cinematicbug/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0200-number-of-islands](https://github.com/cinematicbug/LeetCode/tree/master/0200-number-of-islands) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/cinematicbug/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0898-transpose-matrix](https://github.com/cinematicbug/LeetCode/tree/master/0898-transpose-matrix) |
@@ -425,6 +427,7 @@ My solved LeetCode Questions - Created using [LeetHub 2.0](https://github.com/ma
 | ------- |
 | [0053-maximum-subarray](https://github.com/cinematicbug/LeetCode/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/cinematicbug/LeetCode/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/cinematicbug/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/cinematicbug/LeetCode/tree/master/0070-climbing-stairs) |
 | [0152-maximum-product-subarray](https://github.com/cinematicbug/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/cinematicbug/LeetCode/tree/master/0198-house-robber) |
